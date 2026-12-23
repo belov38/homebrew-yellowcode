@@ -1,6 +1,6 @@
 cask "yellowcode" do
-  version "0.1.0-alpha.60"
-  sha256 "719f6099882ebbefe80ff922a978000d1251816fb7109b872ff29a6705cb6a12"
+  version "0.1.0-alpha.61"
+  sha256 "b894dcad746f056b3a03f4b6afa76c088e2863dd57b408b5a42fe66b8bf44232"
 
   url "https://github.com/belov38/yellowcode/releases/download/v#{version}/Yellowcode-#{version}-macos-arm64.zip"
   name "Yellowcode"
