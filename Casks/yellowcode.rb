@@ -1,10 +1,10 @@
 cask "yellowcode" do
-  version "0.1.0-alpha.61"
-  sha256 "b894dcad746f056b3a03f4b6afa76c088e2863dd57b408b5a42fe66b8bf44232"
+  version "0.1.0-alpha.62"
+  sha256 "401b8d54d4d2f43d7983f54832f2e2d94085aee853f20763b419468bbc25c89c"
 
   url "https://github.com/belov38/yellowcode/releases/download/v#{version}/Yellowcode-#{version}-macos-arm64.zip"
   name "Yellowcode"
-  desc "Read-only viewer and query console for 1C configurations"
+  desc "CLI and desktop viewer for 1C configurations and file databases"
   homepage "https://github.com/belov38/yellowcode"
 
   livecheck do
